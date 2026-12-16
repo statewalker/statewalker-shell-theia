@@ -38,19 +38,19 @@ catalogs:
       version: 0.6.0
     '@statewalker/webrun-files':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-files-browser':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-files-composite':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-files-mem':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-files-s3':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-http-browser':
       specifier: ^0.17.1
       version: 0.17.2
@@ -263,10 +263,10 @@ importers:
     dependencies:
       '@statewalker/webrun-files':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia-shell/theia-files-api':
         specifier: workspace:^
         version: link:../../packages/theia-files-api
@@ -321,10 +321,10 @@ importers:
     dependencies:
       '@statewalker/webrun-files':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia/core':
         specifier: 'catalog:'
         version: 1.76.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -342,16 +342,16 @@ importers:
     dependencies:
       '@statewalker/webrun-files':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-browser':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-composite':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia-shell/theia-files-api':
         specifier: workspace:^
         version: link:../theia-files-api
@@ -384,10 +384,10 @@ importers:
         version: 3.1146.0
       '@statewalker/webrun-files':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-s3':
         specifier: 'catalog:'
-        version: 0.12.0(@aws-sdk/client-s3@3.1146.0)
+        version: 0.12.1(@aws-sdk/client-s3@3.1146.0)
       '@theia-shell/theia-files-mounts':
         specifier: workspace:^
         version: link:../theia-files-mounts
@@ -505,10 +505,10 @@ importers:
     dependencies:
       '@statewalker/webrun-files':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia/core':
         specifier: 'catalog:'
         version: 1.76.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -610,7 +610,7 @@ importers:
     dependencies:
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia-shell/theia-files-api':
         specifier: workspace:^
         version: link:../../../packages/theia-files-api
@@ -809,7 +809,7 @@ importers:
     dependencies:
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@theia-shell/theia-files-api':
         specifier: workspace:^
         version: link:../../../packages/theia-files-api
@@ -2448,22 +2448,22 @@ packages:
   '@statewalker/webrun-biscuit@0.2.3':
     resolution: {integrity: sha512-OgdQqAzzmDI2OQd8Mt1pWlEkAbshIbql0lbRitBqCVAZG0zuGtAS+K2qSoTEczdDGWUrAH+hm/cD9UdoDOXfJA==}
 
-  '@statewalker/webrun-files-browser@0.12.0':
-    resolution: {integrity: sha512-HZhkQAHM3qGE77VlKvRdFxA5xHx4Do+4gOTF7Jm0omi6OHDNyUYpDKEmSKXweWFtMtmpqHtuP2r9qjW6w1PAbg==}
+  '@statewalker/webrun-files-browser@0.12.1':
+    resolution: {integrity: sha512-QZRhk9CXW1hGKFANlZq+LzQTngQ7ntr9Wc7D/Bd/LVMrvAuNQSUZV3pe2VSkzkyCDTC2DiBSHni8lRcyETT3fA==}
 
-  '@statewalker/webrun-files-composite@0.12.0':
-    resolution: {integrity: sha512-scqOp+4wilxgJvVGB+e5aAMATmSkMS6U38nIf9qavTwWW4+wPlWvhlw7HjwAoZf6fyZzFdeBjxiK05pdeDvLVQ==}
+  '@statewalker/webrun-files-composite@0.12.1':
+    resolution: {integrity: sha512-D+0mjEd/hVZA4PILVS3gyysacjZTnadh69TKTTuUJY1fCPTXdi6Ia3B2wi1a2koEpNt/kT/i6D/8nJbD9xDfdQ==}
 
-  '@statewalker/webrun-files-mem@0.12.0':
-    resolution: {integrity: sha512-q8UZAUs3YIvJDPkYKHFvOhBTas0IKP41SJKDVQwxJbmcGrMyH2AbNRltX086VfA6PhO5TXoQW/UQNAEhUOGGUA==}
+  '@statewalker/webrun-files-mem@0.12.1':
+    resolution: {integrity: sha512-LX7Byo1Hosaxsq1ReN009um60YmiwpDK3lWZGHUwOL6fA3yFGDXFZD6x0rvpkJ+lVXSGtQdABgrMGNKl3PLirA==}
 
-  '@statewalker/webrun-files-s3@0.12.0':
-    resolution: {integrity: sha512-gjPYYADPB0WTtpB96b7L2lW+nC/Amu6Ox5KZQkihi2esdFQg9DaT+MIH2b5ImifbKc5A+XpEcWcMWW4aO9InmA==}
+  '@statewalker/webrun-files-s3@0.12.1':
+    resolution: {integrity: sha512-bBkYQd8OWnksQfUsQn+d64sH0erjOi3vOmC2oYYCuvX4DdedD2FalXJa/ovyV+XP6sR2z5zloMclFFCunapRcA==}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.1032.0
 
-  '@statewalker/webrun-files@0.12.0':
-    resolution: {integrity: sha512-8Ygw0JjouDAJ2nNXx8plZkZQ/Pesfdmdtrsyi97sArvjAmzyZ4xZ2e3eyqXEt4MUlc6oG4Q7bVnOvzzQpVWMaA==}
+  '@statewalker/webrun-files@0.12.1':
+    resolution: {integrity: sha512-jkAoRQe51GoaqM/kPD80b1khWeAKbIbaqS8Q5f7jhQxKd6QZg3dCIyGKes7BphvRYb2re0bDbbelHl8i2s59Fw==}
 
   '@statewalker/webrun-http-browser@0.17.2':
     resolution: {integrity: sha512-3KMqiP2RtOhQsJJntzw+8de+ANJBXONzu6JbMYtSVRv4cND5GltjbOVU9G0LIf+B5j6eoFGwq+c5WcZevBYeyg==}
@@ -8763,24 +8763,24 @@ snapshots:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
 
-  '@statewalker/webrun-files-browser@0.12.0':
+  '@statewalker/webrun-files-browser@0.12.1':
     dependencies:
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files-composite@0.12.0':
+  '@statewalker/webrun-files-composite@0.12.1':
     dependencies:
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files-mem@0.12.0':
+  '@statewalker/webrun-files-mem@0.12.1':
     dependencies:
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files-s3@0.12.0(@aws-sdk/client-s3@3.1146.0)':
+  '@statewalker/webrun-files-s3@0.12.1(@aws-sdk/client-s3@3.1146.0)':
     dependencies:
       '@aws-sdk/client-s3': 3.1146.0
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files@0.12.0': {}
+  '@statewalker/webrun-files@0.12.1': {}
 
   '@statewalker/webrun-http-browser@0.17.2':
     dependencies:
